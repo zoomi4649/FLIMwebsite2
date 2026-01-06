@@ -56,6 +56,47 @@ You can also simply open `index.html` directly in your browser, though some feat
 
 Works on all modern browsers (Chrome, Firefox, Safari, Edge).
 
+## GitHub Setup
+
+This repository is initialized with Git. To upload to GitHub:
+
+### Step 1: Create a GitHub Repository
+
+1. Go to [GitHub](https://github.com) and sign in
+2. Click the "+" icon in the top right → "New repository"
+3. Name it (e.g., "FLIMage" or "lifetime-imaging")
+4. **Don't** initialize with README, .gitignore, or license (we already have these)
+5. Click "Create repository"
+
+### Step 2: Connect Local Repository to GitHub
+
+**Option A: Using the setup script (Windows PowerShell):**
+```powershell
+.\setup-github.ps1
+```
+Follow the prompts to enter your GitHub repository URL.
+
+**Option B: Manual setup:**
+```bash
+# Add your GitHub repository as remote (replace with your actual URL)
+git remote add origin https://github.com/yourusername/your-repo-name.git
+
+# Or if using SSH:
+git remote add origin git@github.com:yourusername/your-repo-name.git
+
+# Push your code
+git push -u origin master
+# (or 'git push -u origin main' if your default branch is 'main')
+```
+
+### Step 3: Verify
+
+```bash
+git remote -v
+```
+
+You should see your GitHub repository URL listed.
+
 ## Notes
 
 - The design uses placeholder images (gray boxes) that can be replaced with actual images
