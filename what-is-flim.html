@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What is FLIM? - Lifetime Imaging</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="what-is-flim.css">
+</head>
+<body>
+    <!-- Header / Top Bar -->
+    <header class="top-bar">
+        <div class="container">
+            <div class="logo-placeholder"></div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <div class="dropdown">
+                    <a href="#" class="nav-link">About <span class="arrow">▼</span></a>
+                    <div class="dropdown-content">
+                        <a href="what-is-flim.html">What is FLIM?</a>
+                        <a href="#">Our Team</a>
+                        <a href="#">History</a>
+                    </div>
+                </div>
+                <a href="#" class="nav-link">FAQ</a>
+                <div class="dropdown">
+                    <a href="#" class="nav-link">Products <span class="arrow">▼</span></a>
+                    <div class="dropdown-content">
+                        <a href="#">Hardware</a>
+                        <a href="#">Software</a>
+                    </div>
+                </div>
+                <a href="#" class="nav-link btn-contact">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flim-content">
+        <div class="container">
+            <div class="content-wrapper">
+                <!-- Sidebar Menu -->
+                <aside class="sidebar-menu">
+                    <div class="menu-item active">
+                        <a href="#what-is-flim">What is FLIM?</a>
+                    </div>
+                    <div class="menu-item">
+                        <a href="#how-measured">How can Fluorescence Lifetime be measured?</a>
+                    </div>
+                    <div class="menu-item">
+                        <a href="#applications">Applications</a>
+                    </div>
+                    <div class="menu-item">
+                        <a href="#advantages">Advantages</a>
+                    </div>
+                    <div class="menu-item">
+                        <a href="#technology">Technology</a>
+                    </div>
+                </aside>
+
+                <!-- Main Content Area -->
+                <div class="main-content">
+                    <section id="what-is-flim" class="content-section">
+                        <h1>What is FLIM?</h1>
+                        <div class="content-image-placeholder"></div>
+                        <p>FLIM (Fluorescence Lifetime Imaging Microscopy) is an advanced imaging technique that measures the fluorescence lifetime of fluorophores rather than just their intensity. Unlike traditional fluorescence microscopy, which only provides information about the presence and location of fluorescent molecules, FLIM provides quantitative information about the local environment of these molecules.</p>
+                        <p>Fluorescence lifetime refers to the average time a fluorophore remains in its excited state before returning to the ground state by emitting a photon. This lifetime is typically in the nanosecond range and is sensitive to various environmental factors such as pH, ion concentration, molecular interactions, and proximity to other molecules.</p>
+                        <p>By mapping fluorescence lifetimes across an image, FLIM enables researchers to:</p>
+                        <ul>
+                            <li>Detect molecular interactions through Förster Resonance Energy Transfer (FRET)</li>
+                            <li>Measure local environmental parameters (pH, ion concentration, oxygen levels)</li>
+                            <li>Distinguish between different fluorophores with overlapping emission spectra</li>
+                            <li>Study protein-protein interactions and conformational changes</li>
+                            <li>Investigate cellular metabolism and redox state</li>
+                        </ul>
+                    </section>
+
+                    <section id="how-measured" class="content-section">
+                        <h2>How can Fluorescence Lifetime be measured?</h2>
+                        <div class="content-image-placeholder"></div>
+                        <p>Fluorescence lifetime can be measured using two main approaches:</p>
+                        
+                        <h3>Time-Domain FLIM</h3>
+                        <p>Time-domain FLIM uses pulsed excitation and measures the time delay between the excitation pulse and the emitted photon. This method typically employs:</p>
+                        <ul>
+                            <li>Pulsed lasers or LEDs for excitation</li>
+                            <li>Time-correlated single photon counting (TCSPC) detectors</li>
+                            <li>High-speed electronics to record photon arrival times</li>
+                        </ul>
+                        <p>The fluorescence decay curve is then fitted to an exponential function to extract the lifetime value.</p>
+
+                        <h3>Frequency-Domain FLIM</h3>
+                        <p>Frequency-domain FLIM uses sinusoidally modulated excitation light and measures the phase shift and modulation depth of the emitted fluorescence. This approach:</p>
+                        <ul>
+                            <li>Uses modulated light sources (typically LEDs or lasers)</li>
+                            <li>Measures phase delay and demodulation</li>
+                            <li>Calculates lifetime from phase and modulation data</li>
+                        </ul>
+                    </section>
+
+                    <section id="applications" class="content-section">
+                        <h2>Applications</h2>
+                        <div class="content-image-placeholder"></div>
+                        <p>FLIM has found widespread applications across various fields of biological and biomedical research:</p>
+                        
+                        <h3>Cell Biology</h3>
+                        <p>FLIM is used to study cellular processes such as protein-protein interactions, membrane dynamics, and intracellular signaling pathways. It provides insights into molecular organization and function within living cells.</p>
+
+                        <h3>Medical Research</h3>
+                        <p>In medical research, FLIM is applied to:</p>
+                        <ul>
+                            <li>Cancer research - detecting metabolic changes and tumor microenvironment</li>
+                            <li>Neurodegenerative diseases - studying protein aggregation</li>
+                            <li>Cardiovascular research - investigating cellular metabolism</li>
+                        </ul>
+
+                        <h3>Drug Discovery</h3>
+                        <p>FLIM enables high-throughput screening of drug candidates by detecting changes in cellular metabolism and molecular interactions in response to pharmaceutical compounds.</p>
+                    </section>
+
+                    <section id="advantages" class="content-section">
+                        <h2>Advantages of FLIM</h2>
+                        <div class="content-image-placeholder"></div>
+                        <p>FLIM offers several key advantages over traditional fluorescence microscopy:</p>
+                        <ul>
+                            <li><strong>Quantitative:</strong> Provides absolute lifetime values that are independent of fluorophore concentration</li>
+                            <li><strong>Environment-sensitive:</strong> Lifetime changes reflect local environmental conditions</li>
+                            <li><strong>Multiplexing:</strong> Can distinguish multiple fluorophores with overlapping spectra</li>
+                            <li><strong>FRET detection:</strong> Highly sensitive method for detecting molecular interactions</li>
+                            <li><strong>Artifact-resistant:</strong> Less affected by photobleaching and concentration variations</li>
+                        </ul>
+                    </section>
+
+                    <section id="technology" class="content-section">
+                        <h2>Technology</h2>
+                        <div class="content-image-placeholder"></div>
+                        <p>Modern FLIM systems integrate advanced optical components, high-speed electronics, and sophisticated software for data acquisition and analysis. Key components include:</p>
+                        <ul>
+                            <li>High-repetition-rate pulsed lasers or modulated light sources</li>
+                            <li>Fast detectors (PMTs, SPADs, or cameras)</li>
+                            <li>Time-resolved electronics for photon counting</li>
+                            <li>Specialized software for lifetime calculation and image analysis</li>
+                        </ul>
+                        <p>Our FLIM systems are designed to provide researchers with reliable, high-performance tools for cutting-edge fluorescence lifetime imaging applications.</p>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="mailto:info@lifetime-imaging.com" class="footer-email">
+                    <span class="email-icon">✉</span> info@lifetime-imaging.com
+                </a>
+                <p class="copyright">© 2021 Florida Lifetime Imaging</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="what-is-flim.js"></script>
+</body>
+</html>

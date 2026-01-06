@@ -1,0 +1,2759 @@
+{
+  "id": "27:815",
+  "name": "What is FLIM? Whole Page",
+  "type": "FRAME",
+  "x": -3217.499755859375,
+  "y": 1094,
+  "width": 1440,
+  "height": 1926,
+  "relativeTransform": [
+    [
+      1,
+      0,
+      -3217.499755859375
+    ],
+    [
+      0,
+      1,
+      1094
+    ]
+  ],
+  "constraints": {
+    "horizontal": "MIN",
+    "vertical": "MIN"
+  },
+  "fills": [
+    {
+      "type": "SOLID",
+      "visible": true,
+      "opacity": 1,
+      "blendMode": "NORMAL",
+      "color": {
+        "r": 1,
+        "g": 1,
+        "b": 1
+      },
+      "boundVariables": {}
+    }
+  ],
+  "strokes": [],
+  "strokeWeight": 1,
+  "cornerRadius": 0,
+  "effects": [],
+  "blendMode": "PASS_THROUGH",
+  "layoutAlign": "INHERIT",
+  "layoutGrow": 0,
+  "layoutMode": "NONE",
+  "itemSpacing": 0,
+  "children": [
+    {
+      "id": "27:816",
+      "name": "What is FLIM?",
+      "type": "FRAME",
+      "x": 0,
+      "y": 0.38791656494140625,
+      "width": 1440,
+      "height": 1024,
+      "relativeTransform": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0.38791656494140625
+        ]
+      ],
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "fills": [],
+      "strokes": [],
+      "strokeWeight": 1,
+      "cornerRadius": 0,
+      "effects": [],
+      "blendMode": "PASS_THROUGH",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 32,
+      "children": [
+        {
+          "id": "27:817",
+          "name": "Top Bar",
+          "type": "INSTANCE",
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 64,
+          "relativeTransform": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "constraints": {
+            "horizontal": "MIN",
+            "vertical": "MIN"
+          },
+          "fills": [],
+          "strokes": [],
+          "strokeWeight": 1,
+          "cornerRadius": 0,
+          "effects": [],
+          "blendMode": "PASS_THROUGH",
+          "layoutAlign": "INHERIT",
+          "layoutGrow": 0,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "children": [
+            {
+              "id": "I27:817;27:434",
+              "name": "Rectangle 2",
+              "type": "RECTANGLE",
+              "x": 0,
+              "y": 0,
+              "width": 278.24688720703125,
+              "height": 64,
+              "relativeTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "constraints": {
+                "horizontal": "MIN",
+                "vertical": "MIN"
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.5336538553237915,
+                    "g": 0.5336538553237915,
+                    "b": 0.5336538553237915
+                  },
+                  "boundVariables": {}
+                }
+              ],
+              "strokes": [],
+              "strokeWeight": 1,
+              "cornerRadius": 0,
+              "effects": [],
+              "blendMode": "PASS_THROUGH",
+              "layoutAlign": "INHERIT",
+              "layoutGrow": 0,
+              "children": []
+            },
+            {
+              "id": "I27:817;27:435",
+              "name": "Frame 1",
+              "type": "FRAME",
+              "x": 278.24688720703125,
+              "y": 0,
+              "width": 1161.753173828125,
+              "height": 64,
+              "relativeTransform": [
+                [
+                  1,
+                  0,
+                  278.24688720703125
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "constraints": {
+                "horizontal": "MIN",
+                "vertical": "MIN"
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.8509804010391235,
+                    "g": 0.8509804010391235,
+                    "b": 0.8509804010391235
+                  },
+                  "boundVariables": {}
+                }
+              ],
+              "strokes": [],
+              "strokeWeight": 1,
+              "cornerRadius": 0,
+              "effects": [],
+              "blendMode": "PASS_THROUGH",
+              "layoutAlign": "INHERIT",
+              "layoutGrow": 0,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 48,
+              "children": [
+                {
+                  "id": "I27:817;27:436",
+                  "name": "Home",
+                  "type": "TEXT",
+                  "x": 593.753173828125,
+                  "y": 22.5,
+                  "width": 46,
+                  "height": 19,
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      593.753173828125
+                    ],
+                    [
+                      0,
+                      1,
+                      22.5
+                    ]
+                  ],
+                  "constraints": {
+                    "horizontal": "MIN",
+                    "vertical": "MIN"
+                  },
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0,
+                        "g": 0,
+                        "b": 0
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "effects": [],
+                  "blendMode": "PASS_THROUGH",
+                  "layoutAlign": "INHERIT",
+                  "layoutGrow": 0,
+                  "children": []
+                },
+                {
+                  "id": "I27:817;27:575",
+                  "name": "About",
+                  "type": "INSTANCE",
+                  "x": 687.753173828125,
+                  "y": 20,
+                  "width": 75,
+                  "height": 24,
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      687.753173828125
+                    ],
+                    [
+                      0,
+                      1,
+                      20
+                    ]
+                  ],
+                  "constraints": {
+                    "horizontal": "MIN",
+                    "vertical": "MIN"
+                  },
+                  "fills": [],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "cornerRadius": 0,
+                  "effects": [],
+                  "blendMode": "PASS_THROUGH",
+                  "layoutAlign": "INHERIT",
+                  "layoutGrow": 0,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 4,
+                  "children": [
+                    {
+                      "id": "I27:817;27:575;27:456",
+                      "name": "About",
+                      "type": "TEXT",
+                      "x": 0,
+                      "y": 2.5,
+                      "width": 47,
+                      "height": 19,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          1,
+                          2.5
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "INHERIT",
+                      "layoutGrow": 0,
+                      "children": []
+                    },
+                    {
+                      "id": "I27:817;27:575;27:457",
+                      "name": "Down (下)",
+                      "type": "INSTANCE",
+                      "x": 51,
+                      "y": 0,
+                      "width": 24,
+                      "height": 24,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          51
+                        ],
+                        [
+                          0,
+                          1,
+                          0
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "cornerRadius": 0,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "INHERIT",
+                      "layoutGrow": 0,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "children": [
+                        {
+                          "id": "I27:817;27:575;27:457;1:42",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "x": 6,
+                          "y": 9,
+                          "width": 12,
+                          "height": 6,
+                          "relativeTransform": [
+                            [
+                              1,
+                              0,
+                              6
+                            ],
+                            [
+                              0,
+                              1,
+                              9
+                            ]
+                          ],
+                          "constraints": {
+                            "horizontal": "SCALE",
+                            "vertical": "SCALE"
+                          },
+                          "fills": [],
+                          "strokes": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 0.8509804010391235,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokeWeight": 2,
+                          "cornerRadius": 0,
+                          "effects": [],
+                          "blendMode": "PASS_THROUGH",
+                          "layoutAlign": "INHERIT",
+                          "layoutGrow": 0,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "I27:817;27:443",
+                  "name": "Frame 25",
+                  "type": "FRAME",
+                  "x": 856.6095581054688,
+                  "y": 22.5,
+                  "width": 51.14362716674805,
+                  "height": 19,
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      856.6095581054688
+                    ],
+                    [
+                      0,
+                      1,
+                      22.5
+                    ]
+                  ],
+                  "constraints": {
+                    "horizontal": "MIN",
+                    "vertical": "MIN"
+                  },
+                  "fills": [],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "cornerRadius": 0,
+                  "effects": [],
+                  "blendMode": "PASS_THROUGH",
+                  "layoutAlign": "INHERIT",
+                  "layoutGrow": 0,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 4,
+                  "children": [
+                    {
+                      "id": "I27:817;27:444",
+                      "name": "FAQ",
+                      "type": "TEXT",
+                      "x": 0,
+                      "y": 0,
+                      "width": 31,
+                      "height": 19,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          1,
+                          0
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "INHERIT",
+                      "layoutGrow": 0,
+                      "children": []
+                    },
+                    {
+                      "id": "I27:817;27:445",
+                      "name": "Group 1",
+                      "type": "GROUP",
+                      "x": 35,
+                      "y": 1.4281864166259766,
+                      "width": 16.143627166748047,
+                      "height": 16.143627166748047,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          35
+                        ],
+                        [
+                          0,
+                          1,
+                          1.4281864166259766
+                        ]
+                      ],
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "INHERIT",
+                      "layoutGrow": 0,
+                      "children": [
+                        {
+                          "id": "I27:817;27:446",
+                          "name": "Frame 26",
+                          "type": "FRAME",
+                          "x": 35,
+                          "y": 1.4281864166259766,
+                          "width": 16.143627166748047,
+                          "height": 16.143627166748047,
+                          "relativeTransform": [
+                            [
+                              1,
+                              0,
+                              35
+                            ],
+                            [
+                              0,
+                              1,
+                              1.4281864166259766
+                            ]
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          },
+                          "fills": [],
+                          "strokes": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 0.5600000023841858,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokeWeight": 1.5,
+                          "cornerRadius": 8.071813583374023,
+                          "effects": [],
+                          "blendMode": "PASS_THROUGH",
+                          "layoutAlign": "INHERIT",
+                          "layoutGrow": 0,
+                          "layoutMode": "VERTICAL",
+                          "itemSpacing": 10,
+                          "children": [
+                            {
+                              "id": "I27:817;27:447",
+                              "name": "?",
+                              "type": "TEXT",
+                              "x": 4.571813583374023,
+                              "y": 0.5718135833740234,
+                              "width": 7,
+                              "height": 15,
+                              "relativeTransform": [
+                                [
+                                  1,
+                                  0,
+                                  4.571813583374023
+                                ],
+                                [
+                                  0,
+                                  1,
+                                  0.5718135833740234
+                                ]
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 0.5600000023841858,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [],
+                              "strokeWeight": 1,
+                              "effects": [],
+                              "blendMode": "PASS_THROUGH",
+                              "layoutAlign": "INHERIT",
+                              "layoutGrow": 0,
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "I27:817;27:602",
+                  "name": "Products",
+                  "type": "INSTANCE",
+                  "x": 810.753173828125,
+                  "y": 20,
+                  "width": 97,
+                  "height": 24,
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      810.753173828125
+                    ],
+                    [
+                      0,
+                      1,
+                      20
+                    ]
+                  ],
+                  "constraints": {
+                    "horizontal": "MIN",
+                    "vertical": "MIN"
+                  },
+                  "fills": [],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "cornerRadius": 0,
+                  "effects": [],
+                  "blendMode": "PASS_THROUGH",
+                  "layoutAlign": "INHERIT",
+                  "layoutGrow": 0,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 4,
+                  "children": [
+                    {
+                      "id": "I27:817;27:602;27:582",
+                      "name": "Products",
+                      "type": "TEXT",
+                      "x": 0,
+                      "y": 2.5,
+                      "width": 69,
+                      "height": 19,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          1,
+                          2.5
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "INHERIT",
+                      "layoutGrow": 0,
+                      "children": []
+                    },
+                    {
+                      "id": "I27:817;27:602;27:583",
+                      "name": "Down (下)",
+                      "type": "INSTANCE",
+                      "x": 73,
+                      "y": 0,
+                      "width": 24,
+                      "height": 24,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          73
+                        ],
+                        [
+                          0,
+                          1,
+                          0
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "cornerRadius": 0,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "INHERIT",
+                      "layoutGrow": 0,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "children": [
+                        {
+                          "id": "I27:817;27:602;27:583;1:42",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "x": 6,
+                          "y": 9,
+                          "width": 12,
+                          "height": 6,
+                          "relativeTransform": [
+                            [
+                              1,
+                              0,
+                              6
+                            ],
+                            [
+                              0,
+                              1,
+                              9
+                            ]
+                          ],
+                          "constraints": {
+                            "horizontal": "SCALE",
+                            "vertical": "SCALE"
+                          },
+                          "fills": [],
+                          "strokes": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 0.8509804010391235,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokeWeight": 2,
+                          "cornerRadius": 0,
+                          "effects": [],
+                          "blendMode": "PASS_THROUGH",
+                          "layoutAlign": "INHERIT",
+                          "layoutGrow": 0,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "I27:817;27:448",
+                  "name": "Frame 27",
+                  "type": "FRAME",
+                  "x": 955.753173828125,
+                  "y": 14.5,
+                  "width": 126,
+                  "height": 35,
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      955.753173828125
+                    ],
+                    [
+                      0,
+                      1,
+                      14.5
+                    ]
+                  ],
+                  "constraints": {
+                    "horizontal": "MIN",
+                    "vertical": "MIN"
+                  },
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 1,
+                        "g": 1,
+                        "b": 1
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "cornerRadius": 38,
+                  "effects": [],
+                  "blendMode": "PASS_THROUGH",
+                  "layoutAlign": "INHERIT",
+                  "layoutGrow": 0,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "children": [
+                    {
+                      "id": "I27:817;27:449",
+                      "name": "Contact Us",
+                      "type": "TEXT",
+                      "x": 20,
+                      "y": 8,
+                      "width": 86,
+                      "height": 19,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          20
+                        ],
+                        [
+                          0,
+                          1,
+                          8
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "INHERIT",
+                      "layoutGrow": 0,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "27:818",
+          "name": "Content",
+          "type": "FRAME",
+          "x": 0,
+          "y": 96,
+          "width": 1440,
+          "height": 926,
+          "relativeTransform": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              96
+            ]
+          ],
+          "constraints": {
+            "horizontal": "MIN",
+            "vertical": "MIN"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.8509804010391235,
+                "g": 0.8509804010391235,
+                "b": 0.8509804010391235
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "cornerRadius": 0,
+          "effects": [],
+          "blendMode": "PASS_THROUGH",
+          "layoutAlign": "INHERIT",
+          "layoutGrow": 0,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 48,
+          "children": [
+            {
+              "id": "27:819",
+              "name": "Menu",
+              "type": "FRAME",
+              "x": 120,
+              "y": 48,
+              "width": 250,
+              "height": 319,
+              "relativeTransform": [
+                [
+                  1,
+                  0,
+                  120
+                ],
+                [
+                  0,
+                  1,
+                  48
+                ]
+              ],
+              "constraints": {
+                "horizontal": "MIN",
+                "vertical": "MIN"
+              },
+              "fills": [],
+              "strokes": [],
+              "strokeWeight": 1,
+              "cornerRadius": 0,
+              "effects": [],
+              "blendMode": "PASS_THROUGH",
+              "layoutAlign": "INHERIT",
+              "layoutGrow": 0,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 0,
+              "children": [
+                {
+                  "id": "27:820",
+                  "name": "Frame 4",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "width": 250,
+                  "height": 64,
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      0
+                    ]
+                  ],
+                  "constraints": {
+                    "horizontal": "MIN",
+                    "vertical": "MIN"
+                  },
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 0,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.9019607901573181,
+                        "g": 0.9019607901573181,
+                        "b": 0.9019607901573181
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "strokes": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 0.10000000149011612,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0,
+                        "g": 0,
+                        "b": 0
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "effects": [],
+                  "blendMode": "PASS_THROUGH",
+                  "layoutAlign": "STRETCH",
+                  "layoutGrow": 0,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 4,
+                  "children": [
+                    {
+                      "id": "27:821",
+                      "name": "What is FLIM?",
+                      "type": "TEXT",
+                      "x": 20,
+                      "y": 22.5,
+                      "width": 141.6979522705078,
+                      "height": 19,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          20
+                        ],
+                        [
+                          0,
+                          1,
+                          22.5
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0.4951923191547394,
+                            "g": 0.4951923191547394,
+                            "b": 0.4951923191547394
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "INHERIT",
+                      "layoutGrow": 0,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "27:822",
+                  "name": "Frame 5",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 64,
+                  "width": 250,
+                  "height": 64,
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      64
+                    ]
+                  ],
+                  "constraints": {
+                    "horizontal": "MIN",
+                    "vertical": "MIN"
+                  },
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 0,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.9019607901573181,
+                        "g": 0.9019607901573181,
+                        "b": 0.9019607901573181
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "strokes": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 0.10000000149011612,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0,
+                        "g": 0,
+                        "b": 0
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "cornerRadius": 0,
+                  "effects": [],
+                  "blendMode": "PASS_THROUGH",
+                  "layoutAlign": "STRETCH",
+                  "layoutGrow": 0,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 4,
+                  "children": [
+                    {
+                      "id": "27:823",
+                      "name": "How can Fluorescence Lifetime be measured?",
+                      "type": "TEXT",
+                      "x": 20,
+                      "y": 13,
+                      "width": 210,
+                      "height": 38,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          20
+                        ],
+                        [
+                          0,
+                          1,
+                          13
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "INHERIT",
+                      "layoutGrow": 0,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "27:824",
+                  "name": "Frame 6",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 128,
+                  "width": 250,
+                  "height": 191,
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      128
+                    ]
+                  ],
+                  "constraints": {
+                    "horizontal": "MIN",
+                    "vertical": "MIN"
+                  },
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 0,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.9019607901573181,
+                        "g": 0.9019607901573181,
+                        "b": 0.9019607901573181
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "strokes": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 0.10000000149011612,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0,
+                        "g": 0,
+                        "b": 0
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "cornerRadius": 0,
+                  "effects": [],
+                  "blendMode": "PASS_THROUGH",
+                  "layoutAlign": "STRETCH",
+                  "layoutGrow": 0,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 16,
+                  "children": [
+                    {
+                      "id": "27:825",
+                      "name": "What can FLIM tell me?",
+                      "type": "TEXT",
+                      "x": 20.000106811523438,
+                      "y": 24,
+                      "width": 209.99989318847656,
+                      "height": 19,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          20.000106811523438
+                        ],
+                        [
+                          0,
+                          1,
+                          24
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "INHERIT",
+                      "layoutGrow": 0,
+                      "children": []
+                    },
+                    {
+                      "id": "27:826",
+                      "name": "Frame 45",
+                      "type": "FRAME",
+                      "x": 20,
+                      "y": 59,
+                      "width": 207,
+                      "height": 19,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          20
+                        ],
+                        [
+                          0,
+                          1,
+                          59
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "cornerRadius": 0,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "INHERIT",
+                      "layoutGrow": 0,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 10,
+                      "children": [
+                        {
+                          "id": "27:827",
+                          "name": "FRET Biosensor Imaging",
+                          "type": "TEXT",
+                          "x": 24,
+                          "y": 0,
+                          "width": 183,
+                          "height": 19,
+                          "relativeTransform": [
+                            [
+                              1,
+                              0,
+                              24
+                            ],
+                            [
+                              0,
+                              1,
+                              0
+                            ]
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 0.4000000059604645,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "effects": [],
+                          "blendMode": "PASS_THROUGH",
+                          "layoutAlign": "INHERIT",
+                          "layoutGrow": 0,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "27:828",
+                      "name": "Frame 46",
+                      "type": "FRAME",
+                      "x": 20,
+                      "y": 94,
+                      "width": 210,
+                      "height": 38,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          20
+                        ],
+                        [
+                          0,
+                          1,
+                          94
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "cornerRadius": 0,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "STRETCH",
+                      "layoutGrow": 0,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 10,
+                      "children": [
+                        {
+                          "id": "27:829",
+                          "name": "Separate Fluorophores with Spectral Overlap",
+                          "type": "TEXT",
+                          "x": 24,
+                          "y": 0,
+                          "width": 186,
+                          "height": 38,
+                          "relativeTransform": [
+                            [
+                              1,
+                              0,
+                              24
+                            ],
+                            [
+                              0,
+                              1,
+                              0
+                            ]
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 0.4000000059604645,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "effects": [],
+                          "blendMode": "PASS_THROUGH",
+                          "layoutAlign": "INHERIT",
+                          "layoutGrow": 1,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "27:830",
+                      "name": "Frame 47",
+                      "type": "FRAME",
+                      "x": 20,
+                      "y": 148,
+                      "width": 209,
+                      "height": 19,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          20
+                        ],
+                        [
+                          0,
+                          1,
+                          148
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "cornerRadius": 0,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "INHERIT",
+                      "layoutGrow": 0,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 10,
+                      "children": [
+                        {
+                          "id": "27:831",
+                          "name": "Metabolic or pH Imaging",
+                          "type": "TEXT",
+                          "x": 24,
+                          "y": 0,
+                          "width": 185,
+                          "height": 19,
+                          "relativeTransform": [
+                            [
+                              1,
+                              0,
+                              24
+                            ],
+                            [
+                              0,
+                              1,
+                              0
+                            ]
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 0.4000000059604645,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "effects": [],
+                          "blendMode": "PASS_THROUGH",
+                          "layoutAlign": "INHERIT",
+                          "layoutGrow": 0,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "27:832",
+              "name": "Content",
+              "type": "FRAME",
+              "x": 418,
+              "y": 48,
+              "width": 942,
+              "height": 1735,
+              "relativeTransform": [
+                [
+                  1,
+                  0,
+                  418
+                ],
+                [
+                  0,
+                  1,
+                  48
+                ]
+              ],
+              "constraints": {
+                "horizontal": "MIN",
+                "vertical": "MIN"
+              },
+              "fills": [],
+              "strokes": [],
+              "strokeWeight": 1,
+              "cornerRadius": 0,
+              "effects": [],
+              "blendMode": "PASS_THROUGH",
+              "layoutAlign": "INHERIT",
+              "layoutGrow": 0,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 48,
+              "children": [
+                {
+                  "id": "27:833",
+                  "name": "Frame 19",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "width": 942,
+                  "height": 286,
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      0
+                    ]
+                  ],
+                  "constraints": {
+                    "horizontal": "MIN",
+                    "vertical": "MIN"
+                  },
+                  "fills": [],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "cornerRadius": 0,
+                  "effects": [],
+                  "blendMode": "PASS_THROUGH",
+                  "layoutAlign": "STRETCH",
+                  "layoutGrow": 0,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 32,
+                  "children": [
+                    {
+                      "id": "27:834",
+                      "name": "What is FLIM?",
+                      "type": "TEXT",
+                      "x": 0,
+                      "y": 0,
+                      "width": 649.2277221679688,
+                      "height": 34,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          1,
+                          0
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "INHERIT",
+                      "layoutGrow": 0,
+                      "children": []
+                    },
+                    {
+                      "id": "27:835",
+                      "name": "Frame 48",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 66,
+                      "width": 942,
+                      "height": 220,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          1,
+                          66
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "cornerRadius": 0,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "STRETCH",
+                      "layoutGrow": 0,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 64,
+                      "children": [
+                        {
+                          "id": "27:836",
+                          "name": "About Flim Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris sollicitudin, orci ac consequat accumsan, erat nisl facilisis turpis, nec pulvinar turpis neque eu lorem. Pellentesque semper cursus est, id luctus sem vulputate ac. Donec eget bibendum est, non fermentum dui. About Flim Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris sollicitudin, orci ac consequat accumsan, erat nisl facilisis turpis, nec pulvinar turpis neque eu lorem. Pellentesque semper cursus est, id luctus sem vulputate ac. Donec eget bibendum est, non fermentum dui.",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 0,
+                          "width": 545.0625,
+                          "height": 220,
+                          "relativeTransform": [
+                            [
+                              1,
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              1,
+                              0
+                            ]
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "effects": [],
+                          "blendMode": "PASS_THROUGH",
+                          "layoutAlign": "INHERIT",
+                          "layoutGrow": 1,
+                          "children": []
+                        },
+                        {
+                          "id": "27:837",
+                          "name": "Rectangle 7",
+                          "type": "RECTANGLE",
+                          "x": 609.0625,
+                          "y": 4.819793701171875,
+                          "width": 332.9375,
+                          "height": 210.36041259765625,
+                          "relativeTransform": [
+                            [
+                              1,
+                              0,
+                              609.0625
+                            ],
+                            [
+                              0,
+                              1,
+                              4.819793701171875
+                            ]
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0.38750001788139343,
+                                "g": 0.38750001788139343,
+                                "b": 0.38750001788139343
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "cornerRadius": 8,
+                          "effects": [],
+                          "blendMode": "PASS_THROUGH",
+                          "layoutAlign": "INHERIT",
+                          "layoutGrow": 0,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "27:838",
+                  "name": "Frame 19",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 334,
+                  "width": 942,
+                  "height": 462.36041259765625,
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      334
+                    ]
+                  ],
+                  "constraints": {
+                    "horizontal": "MIN",
+                    "vertical": "MIN"
+                  },
+                  "fills": [],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "cornerRadius": 0,
+                  "effects": [],
+                  "blendMode": "PASS_THROUGH",
+                  "layoutAlign": "STRETCH",
+                  "layoutGrow": 0,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 32,
+                  "children": [
+                    {
+                      "id": "27:839",
+                      "name": "How can Fluorescence Lifetime be measured?",
+                      "type": "TEXT",
+                      "x": 0,
+                      "y": 0,
+                      "width": 649.2277221679688,
+                      "height": 34,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          1,
+                          0
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "INHERIT",
+                      "layoutGrow": 0,
+                      "children": []
+                    },
+                    {
+                      "id": "27:840",
+                      "name": "About Flim Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris sollicitudin, orci ac consequat accumsan, erat nisl facilisis turpis, nec pulvinar turpis neque eu lorem. Pellentesque semper cursus est, id luctus sem vulputate ac. Donec eget bibendum est, non fermentum dui. About Flim Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris sollicitudin, orci ac consequat accumsan, erat nisl facilisis turpis, nec pulvinar turpis neque eu lorem. Pellentesque semper cursus est, id luctus sem vulputate ac. Donec eget bibendum est, non fermentum dui.",
+                      "type": "TEXT",
+                      "x": 0,
+                      "y": 66,
+                      "width": 942,
+                      "height": 154,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          1,
+                          66
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "STRETCH",
+                      "layoutGrow": 0,
+                      "children": []
+                    },
+                    {
+                      "id": "27:841",
+                      "name": "Frame 49",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 251.99996948242188,
+                      "width": 697.875,
+                      "height": 210.36041259765625,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          1,
+                          251.99996948242188
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "cornerRadius": 0,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "INHERIT",
+                      "layoutGrow": 0,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 32,
+                      "children": [
+                        {
+                          "id": "27:842",
+                          "name": "Rectangle 7",
+                          "type": "RECTANGLE",
+                          "x": 0,
+                          "y": 0,
+                          "width": 332.9375,
+                          "height": 210.36041259765625,
+                          "relativeTransform": [
+                            [
+                              1,
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              1,
+                              0
+                            ]
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0.38750001788139343,
+                                "g": 0.38750001788139343,
+                                "b": 0.38750001788139343
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "cornerRadius": 8,
+                          "effects": [],
+                          "blendMode": "PASS_THROUGH",
+                          "layoutAlign": "INHERIT",
+                          "layoutGrow": 0,
+                          "children": []
+                        },
+                        {
+                          "id": "27:843",
+                          "name": "Rectangle 8",
+                          "type": "RECTANGLE",
+                          "x": 364.9375,
+                          "y": 0,
+                          "width": 332.9375,
+                          "height": 210.36041259765625,
+                          "relativeTransform": [
+                            [
+                              1,
+                              0,
+                              364.9375
+                            ],
+                            [
+                              0,
+                              1,
+                              0
+                            ]
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0.38750001788139343,
+                                "g": 0.38750001788139343,
+                                "b": 0.38750001788139343
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "cornerRadius": 8,
+                          "effects": [],
+                          "blendMode": "PASS_THROUGH",
+                          "layoutAlign": "INHERIT",
+                          "layoutGrow": 0,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "27:844",
+                  "name": "Frame 20",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 844.3604125976562,
+                  "width": 942,
+                  "height": 706,
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      844.3604125976562
+                    ]
+                  ],
+                  "constraints": {
+                    "horizontal": "MIN",
+                    "vertical": "MIN"
+                  },
+                  "fills": [],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "cornerRadius": 0,
+                  "effects": [],
+                  "blendMode": "PASS_THROUGH",
+                  "layoutAlign": "STRETCH",
+                  "layoutGrow": 0,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 32,
+                  "children": [
+                    {
+                      "id": "27:845",
+                      "name": "What can FLIM tell me?",
+                      "type": "TEXT",
+                      "x": 0,
+                      "y": 0,
+                      "width": 649.2277221679688,
+                      "height": 34,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          1,
+                          0
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "INHERIT",
+                      "layoutGrow": 0,
+                      "children": []
+                    },
+                    {
+                      "id": "27:846",
+                      "name": "Frame 50",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 66,
+                      "width": 942,
+                      "height": 192,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          1,
+                          66
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "cornerRadius": 0,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "STRETCH",
+                      "layoutGrow": 0,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "children": [
+                        {
+                          "id": "27:847",
+                          "name": "FRET Biosensor Imaging",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 0,
+                          "width": 649.2277221679688,
+                          "height": 22,
+                          "relativeTransform": [
+                            [
+                              1,
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              1,
+                              0
+                            ]
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "effects": [],
+                          "blendMode": "PASS_THROUGH",
+                          "layoutAlign": "INHERIT",
+                          "layoutGrow": 0,
+                          "children": []
+                        },
+                        {
+                          "id": "27:848",
+                          "name": "About Flim Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris sollicitudin, orci ac consequat accumsan, erat nisl facilisis turpis, nec pulvinar turpis neque eu lorem. Pellentesque semper cursus est, id luctus sem vulputate ac. Donec eget bibendum est, non fermentum dui. About Flim Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris sollicitudin, orci ac consequat accumsan, erat nisl facilisis turpis, nec pulvinar turpis neque eu lorem. Pellentesque semper cursus est, id luctus sem vulputate ac. Donec eget bibendum est, non fermentum dui.",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 38,
+                          "width": 942,
+                          "height": 154,
+                          "relativeTransform": [
+                            [
+                              1,
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              1,
+                              38
+                            ]
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "effects": [],
+                          "blendMode": "PASS_THROUGH",
+                          "layoutAlign": "STRETCH",
+                          "layoutGrow": 0,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "27:849",
+                      "name": "Frame 51",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 290,
+                      "width": 942,
+                      "height": 192,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          1,
+                          290
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "cornerRadius": 0,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "STRETCH",
+                      "layoutGrow": 0,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "children": [
+                        {
+                          "id": "27:850",
+                          "name": "Separate Fluorophores with Spectral Overlap",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 0,
+                          "width": 649.2277221679688,
+                          "height": 22,
+                          "relativeTransform": [
+                            [
+                              1,
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              1,
+                              0
+                            ]
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "effects": [],
+                          "blendMode": "PASS_THROUGH",
+                          "layoutAlign": "INHERIT",
+                          "layoutGrow": 0,
+                          "children": []
+                        },
+                        {
+                          "id": "27:851",
+                          "name": "About Flim Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris sollicitudin, orci ac consequat accumsan, erat nisl facilisis turpis, nec pulvinar turpis neque eu lorem. Pellentesque semper cursus est, id luctus sem vulputate ac. Donec eget bibendum est, non fermentum dui. About Flim Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris sollicitudin, orci ac consequat accumsan, erat nisl facilisis turpis, nec pulvinar turpis neque eu lorem. Pellentesque semper cursus est, id luctus sem vulputate ac. Donec eget bibendum est, non fermentum dui.",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 38,
+                          "width": 942,
+                          "height": 154,
+                          "relativeTransform": [
+                            [
+                              1,
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              1,
+                              38
+                            ]
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "effects": [],
+                          "blendMode": "PASS_THROUGH",
+                          "layoutAlign": "STRETCH",
+                          "layoutGrow": 0,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "27:852",
+                      "name": "Frame 52",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 514,
+                      "width": 942,
+                      "height": 192,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          1,
+                          514
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "cornerRadius": 0,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "STRETCH",
+                      "layoutGrow": 0,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "children": [
+                        {
+                          "id": "27:853",
+                          "name": "Metabolic or pH Imaging",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 0,
+                          "width": 649.2277221679688,
+                          "height": 22,
+                          "relativeTransform": [
+                            [
+                              1,
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              1,
+                              0
+                            ]
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "effects": [],
+                          "blendMode": "PASS_THROUGH",
+                          "layoutAlign": "INHERIT",
+                          "layoutGrow": 0,
+                          "children": []
+                        },
+                        {
+                          "id": "27:854",
+                          "name": "About Flim Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris sollicitudin, orci ac consequat accumsan, erat nisl facilisis turpis, nec pulvinar turpis neque eu lorem. Pellentesque semper cursus est, id luctus sem vulputate ac. Donec eget bibendum est, non fermentum dui. About Flim Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris sollicitudin, orci ac consequat accumsan, erat nisl facilisis turpis, nec pulvinar turpis neque eu lorem. Pellentesque semper cursus est, id luctus sem vulputate ac. Donec eget bibendum est, non fermentum dui.",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 38,
+                          "width": 942,
+                          "height": 154,
+                          "relativeTransform": [
+                            [
+                              1,
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              1,
+                              38
+                            ]
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "effects": [],
+                          "blendMode": "PASS_THROUGH",
+                          "layoutAlign": "STRETCH",
+                          "layoutGrow": 0,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "27:855",
+                  "name": "Frame 4",
+                  "type": "FRAME",
+                  "x": 624,
+                  "y": 1598.3603515625,
+                  "width": 318,
+                  "height": 88,
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      624
+                    ],
+                    [
+                      0,
+                      1,
+                      1598.3603515625
+                    ]
+                  ],
+                  "constraints": {
+                    "horizontal": "MIN",
+                    "vertical": "MIN"
+                  },
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.8676470518112183,
+                        "g": 0.8676470518112183,
+                        "b": 0.8676470518112183
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "cornerRadius": 24,
+                  "effects": [],
+                  "blendMode": "PASS_THROUGH",
+                  "layoutAlign": "INHERIT",
+                  "layoutGrow": 0,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 32,
+                  "children": [
+                    {
+                      "id": "27:856",
+                      "name": "Frame 42",
+                      "type": "FRAME",
+                      "x": 32,
+                      "y": 32,
+                      "width": 254,
+                      "height": 24,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          32
+                        ],
+                        [
+                          0,
+                          1,
+                          32
+                        ]
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      },
+                      "fills": [],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "cornerRadius": 0,
+                      "effects": [],
+                      "blendMode": "PASS_THROUGH",
+                      "layoutAlign": "STRETCH",
+                      "layoutGrow": 0,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 22,
+                      "children": [
+                        {
+                          "id": "27:857",
+                          "name": "FLIM Applications",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 1,
+                          "width": 156.3426513671875,
+                          "height": 22,
+                          "relativeTransform": [
+                            [
+                              1,
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              1,
+                              1
+                            ]
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "effects": [],
+                          "blendMode": "PASS_THROUGH",
+                          "layoutAlign": "INHERIT",
+                          "layoutGrow": 0,
+                          "children": []
+                        },
+                        {
+                          "id": "27:858",
+                          "name": "Down (下)",
+                          "type": "INSTANCE",
+                          "x": 230,
+                          "y": 24,
+                          "width": 24,
+                          "height": 24,
+                          "relativeTransform": [
+                            [
+                              0,
+                              1,
+                              230
+                            ],
+                            [
+                              -1,
+                              0,
+                              24
+                            ]
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          },
+                          "fills": [],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "cornerRadius": 0,
+                          "effects": [],
+                          "blendMode": "PASS_THROUGH",
+                          "layoutAlign": "INHERIT",
+                          "layoutGrow": 0,
+                          "layoutMode": "NONE",
+                          "itemSpacing": 0,
+                          "children": [
+                            {
+                              "id": "I27:858;1:42",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "x": 6,
+                              "y": 9,
+                              "width": 12,
+                              "height": 6,
+                              "relativeTransform": [
+                                [
+                                  1,
+                                  0,
+                                  6
+                                ],
+                                [
+                                  0,
+                                  1,
+                                  9
+                                ]
+                              ],
+                              "constraints": {
+                                "horizontal": "SCALE",
+                                "vertical": "SCALE"
+                              },
+                              "fills": [],
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 0.8509804010391235,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokeWeight": 2,
+                              "cornerRadius": 0,
+                              "effects": [],
+                              "blendMode": "PASS_THROUGH",
+                              "layoutAlign": "INHERIT",
+                              "layoutGrow": 0,
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
